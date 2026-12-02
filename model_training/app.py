@@ -179,4 +179,4 @@ def prioritize_batch():
 # ─────────────────────────────────────────
 if __name__ == "__main__":
     print("🚀 Starting Civic Issue Priority API...")
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    app.run(debug=True, host="0.0.0.0", port=5001)
